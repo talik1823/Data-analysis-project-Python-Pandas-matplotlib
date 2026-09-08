@@ -11,7 +11,7 @@ I have used Pandas, matplotlib, and scipy in this project'''
 
 
 
-# This function is loading the file from known place and know file name AKA "nasa.csv"
+# This function is loading the file from known place and known file name AKA "nasa.csv"
 
 def load_data():
     try:
