@@ -6,8 +6,8 @@ from scipy import  stats
 
 
 '''This program gets A .csv file Report that contain index on asteroids. 
-In this program I made function that will process this information to get a better understanding of the Data
-There was use in Pandas, matplotlib, and scipy in this project'''
+In this program I made functions that will process this information to get a better understanding of the Data.
+I have used Pandas, matplotlib, and scipy in this project'''
 
 
 
